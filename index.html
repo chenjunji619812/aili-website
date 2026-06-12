@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>艾丽 - 女性全生命周期健康管理品牌</title>
+    <meta name="description" content="艾丽是植恩生物旗下女性健康管理品牌，专注体重管理、营养补充、私密健康、情绪与睡眠等全周期女性健康产品，医药级品质。">
+    <meta name="keywords" content="艾丽,女性健康,体重管理,奥利司他,植恩生物,健康管理">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- 顶部通知栏 -->
+    <div class="top-bar">
+        植恩生物旗下女性健康管理品牌 · 医药级品质守护
+    </div>
+
+    <!-- 导航栏 -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <div class="nav-logo-placeholder">艾丽</div>
+                <span class="nav-logo-text">艾丽<span>Aili</span></span>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="active">首页</a></li>
+                <li><a href="about.html">关于艾丽</a></li>
+                <li><a href="strength.html">产研实力</a></li>
+                <li><a href="products.html">产品中心</a></li>
+                <li><a href="health.html">健康科普</a></li>
+                <li><a href="news.html">公司动态</a></li>
+                <li><a href="contact.html" class="nav-cta">购买咨询</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Banner -->
+    <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+            <div class="hero-badge animate-fade-in">植恩生物旗下品牌</div>
+            <h1 class="animate-fade-in-up">女性全生命周期<br>健康守护官</h1>
+            <p class="hero-subtitle animate-fade-in-up">以科学配方陪伴女性每一段旅程<br>从体重管理到私密健康，我们用心守护</p>
+            <div class="hero-buttons animate-fade-in-up">
+                <a href="products.html" class="btn btn-primary">了解产品</a>
+                <a href="about.html" class="btn btn-outline">品牌故事</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 产品中心板块 - Tab切换 -->
+    <section class="section products-preview" id="products-preview">
+        <div class="container">
+            <div class="section-header reveal">
+                <div class="section-label">产品中心</div>
+                <h2 class="section-title">科学为本，品质可见</h2>
+                <p class="section-subtitle">每一款产品，都是对品质的一份认真回答</p>
+            </div>
+
+            <!-- 类别 Tab 切换 -->
+            <div class="product-tabs reveal">
+                <button class="product-tab active" data-tab="weight">
+                    <i class="fas fa-weight-scale"></i>
+                    <span>体重管理</span>
+                </button>
+                <button class="product-tab" data-tab="nutrition">
+                    <i class="fas fa-apple-whole"></i>
+                    <span>营养补充</span>
+                </button>
+                <button class="product-tab" data-tab="intimate">
+                    <i class="fas fa-heart-pulse"></i>
+                    <span>私密健康</span>
+                </button>
+                <button class="product-tab" data-tab="emotion">
+                    <i class="fas fa-moon"></i>
+                    <span>情绪与睡眠</span>
+                </button>
+            </div>
+
+            <!-- 体重管理 -->
+            <div class="product-tab-panel active" id="tab-weight">
+                <div class="product-showcase reveal">
+                    <div class="product-showcase-info">
+                        <div class="product-showcase-badge">OTC · 非处方药</div>
+                        <h3 class="product-showcase-name">艾丽<sup>®</sup>奥利司他胶囊</h3>
+                        <p class="product-showcase-desc">医药级脂肪酶抑制剂，科学阻断饮食脂肪吸收，经临床验证的体重管理方案。通过抑制肠道脂肪酶活性，减少膳食脂肪约30%的吸收，配合合理饮食辅助体重控制。</p>
+                        <ul class="product-showcase-tags">
+                            <li><i class="fas fa-check-circle"></i> 国家药品批准文号</li>
+                            <li><i class="fas fa-check-circle"></i> GMP标准生产</li>
+                            <li><i class="fas fa-check-circle"></i> 临床研究支持</li>
+                        </ul>
+                        <div class="product-showcase-actions">
+                            <a href="products.html" class="btn btn-primary">了解更多</a>
+                            <a href="contact.html" class="btn btn-outline">购买咨询</a>
+                        </div>
+                    </div>
+                    <div class="product-showcase-image">
+                        <div class="product-showcase-img-wrap">
+                            <img src="images/艾丽奥利司他产品图片.png" alt="艾丽奥利司他胶囊" class="product-showcase-img">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 营养补充 -->
+            <div class="product-tab-panel" id="tab-nutrition">
+                <div class="product-showcase reveal">
+                    <div class="product-showcase-info">
+                        <div class="product-showcase-badge">OTC</div>
+                        <h3 class="product-showcase-name">艾丽<sup>®</sup>蛋白琥珀酸铁口服溶液</h3>
+                        <p class="product-showcase-desc">以蛋白琥珀酸铁为活性成分，铁元素与蛋白质载体结合，温和易吸收，有效减少胃肠道刺激。专为女性气血养护设计，守护每日健康活力。</p>
+                        <ul class="product-showcase-tags">
+                            <li><i class="fas fa-check-circle"></i> 温和不刺激肠胃</li>
+                            <li><i class="fas fa-check-circle"></i> 科学配方易吸收</li>
+                            <li><i class="fas fa-check-circle"></i> 适合女性人群</li>
+                        </ul>
+                        <div class="product-showcase-actions">
+                            <a href="products.html" class="btn btn-primary">了解更多</a>
+                            <a href="contact.html" class="btn btn-outline">购买咨询</a>
+                        </div>
+                    </div>
+                    <div class="product-showcase-image">
+                        <div class="product-showcase-img-wrap">
+                            <img src="images/6支装蛋白琥珀2.png" alt="艾丽蛋白琥珀酸铁口服溶液" class="product-showcase-img">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 私密健康 -->
+            <div class="product-tab-panel" id="tab-intimate">
+                <div class="product-showcase reveal">
+                    <div class="product-showcase-info">
+                        <div class="product-showcase-badge">OTC</div>
+                        <h3 class="product-showcase-name">艾丽<sup>®</sup>硝酸咪康唑栓</h3>
+                        <p class="product-showcase-desc">以硝酸咪康唑为活性成分，具有广谱抗真菌活性，针对女性私密区域常见感染问题。温和配方，局部用药，精准作用，保护女性私密健康。</p>
+                        <ul class="product-showcase-tags">
+                            <li><i class="fas fa-check-circle"></i> 广谱抗真菌</li>
+                            <li><i class="fas fa-check-circle"></i> 温和局部用药</li>
+                            <li><i class="fas fa-check-circle"></i> 专业私密护理</li>
+                        </ul>
+                        <div class="product-showcase-actions">
+                            <a href="products.html" class="btn btn-primary">了解更多</a>
+                            <a href="contact.html" class="btn btn-outline">购买咨询</a>
+                        </div>
+                    </div>
+                    <div class="product-showcase-image">
+                        <div class="product-showcase-img-wrap">
+                            <i class="fas fa-capsules"></i>
+                            <p>硝酸咪康唑栓</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 情绪与睡眠 - 空状态 -->
+            <div class="product-tab-panel" id="tab-emotion">
+                <div class="product-tab-empty">
+                    <div class="product-tab-empty-icon">
+                        <i class="fas fa-moon"></i>
+                    </div>
+                    <h3>情绪与睡眠系列</h3>
+                    <p>艾丽情绪与睡眠系列产品正在研发中，将于近期上线，敬请期待</p>
+                    <a href="contact.html" class="btn btn-primary" style="margin-top: var(--spacing-md);">咨询更多信息</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 公司简介板块 -->
+    <section class="section about-preview">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image reveal">
+                    <div style="width: 100%; height: 400px; background: linear-gradient(135deg, var(--primary-bg), var(--primary-light)); border-radius: var(--radius-xl); display: flex; align-items: center; justify-content: center; flex-direction: column;">
+                        <i class="fas fa-building" style="font-size: 5rem; color: var(--primary); opacity: 0.5; margin-bottom: 1rem;"></i>
+                        <p style="color: var(--gray-500);">植恩生物公司配图</p>
+                    </div>
+                </div>
+                <div class="about-content reveal">
+                    <div class="section-label">公司简介</div>
+                    <h2 class="section-title">植恩生物，以制药标准守护健康</h2>
+                    <p class="about-text">植恩生物技术股份有限公司成立于2003年，总部位于重庆，是一家集药物研发、生产制造、商业化运营于一体的综合性医药企业。拥有符合GMP标准的现代化生产基地与国家级企业技术中心，业务覆盖药品研发、原料药生产、制剂制造及健康产品运营等多个领域。</p>
+                    
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">2003</span>
+                            <span class="stat-label">年成立</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number"><span class="count-up" data-count="20" data-suffix="+">0</span></span>
+                            <span class="stat-label">年制药研发经验</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number"><span class="count-up" data-count="120" data-suffix="+">0</span></span>
+                            <span class="stat-label">药品批准文号</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number"><span class="count-up" data-count="50" data-suffix="万+">0</span></span>
+                            <span class="stat-label">年产能（万盒）</span>
+                        </div>
+                    </div>
+
+                    <a href="about.html" class="btn btn-primary" style="margin-top: var(--spacing-lg);">了解更多</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 企业资质板块 - 8个证书 -->
+    <section class="section certificates-preview">
+        <div class="container">
+            <div class="section-header reveal">
+                <div class="section-label">企业资质</div>
+                <h2 class="section-title">每一项认证，都是实力的勋章</h2>
+                <p class="section-subtitle">从原料到成品，每一步都有标准可循、有资质可鉴、有记录可查</p>
+            </div>
+
+            <div class="cert-grid">
+                <div class="cert-card reveal">
+                    <img src="images/cert-gmp.png" alt="GMP认证" class="cert-img">
+                    <h3 class="cert-name">GMP认证</h3>
+                </div>
+                <div class="cert-card reveal">
+                    <img src="images/cert-license.png" alt="药品生产许可证" class="cert-img">
+                    <h3 class="cert-name">药品生产许可证</h3>
+                </div>
+                <div class="cert-card reveal">
+                    <img src="images/cert-approval.png" alt="药品批准文号" class="cert-img">
+                    <h3 class="cert-name">药品批准文号</h3>
+                </div>
+                <div class="cert-card reveal">
+                    <img src="images/cert-test.png" alt="质量检测报告" class="cert-img">
+                    <h3 class="cert-name">质量检测报告</h3>
+                </div>
+                <div class="cert-card reveal">
+                    <img src="images/cert-iso.png" alt="ISO质量体系认证" class="cert-img">
+                    <h3 class="cert-name">ISO质量体系认证</h3>
+                </div>
+                <div class="cert-card reveal">
+                    <img src="images/cert-internet.png" alt="互联网药品信息服务资格证" class="cert-img">
+                    <h3 class="cert-name">互联网药品信息服务资格证</h3>
+                </div>
+                <div class="cert-card reveal">
+                    <img src="images/cert-tech.png" alt="国家企业技术中心" class="cert-img">
+                    <h3 class="cert-name">国家企业技术中心</h3>
+                </div>
+                <div class="cert-card reveal">
+                    <img src="images/cert-postdoc.png" alt="博士后科研工作站" class="cert-img">
+                    <h3 class="cert-name">博士后科研工作站</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 健康科普板块 -->
+    <section class="section news-preview">
+        <div class="container">
+            <div class="section-header reveal">
+                <div class="section-label">健康科普</div>
+                <h2 class="section-title">用专业知识做底，把女性健康讲得温暖易懂</h2>
+                <p class="section-subtitle">集结药学与营养学专业人士，把健康知识讲得清楚、说得温暖</p>
+            </div>
+
+            <div class="news-grid">
+                <div class="news-card reveal" onclick="location.href='health-detail.html'">
+                    <div class="news-image">
+                        <div style="width: 100%; height: 100%; background: linear-gradient(135deg, #a8e6cf, #88d8b0); display: flex; align-items: center; justify-content: center; flex-direction: column;">
+                            <i class="fas fa-apple-alt" style="font-size: 3rem; color: #fff; opacity: 0.8; margin-bottom: 0.5rem;"></i>
+                            <p style="color: #fff; font-size: 0.9rem;">没厨房不开火也能做减脂餐</p>
+                        </div>
+                        <div class="news-category">减脂饮食</div>
+                    </div>
+                    <div class="news-content">
+                        <h3 class="news-title">没厨房不开火也能做减脂餐</h3>
+                        <p class="news-excerpt">燕麦、吐司面包、金枪鱼罐头、新鲜蔬果…这些健康食材，让你无需厨房也能做出营养减脂餐。</p>
+                        <div class="news-meta">
+                            <span><i class="far fa-calendar"></i> 2026-06-05</span>
+                            <span><i class="far fa-eye"></i> 1,280</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="news-card reveal" onclick="location.href='health-detail.html'">
+                    <div class="news-image">
+                        <div style="width: 100%; height: 100%; background: linear-gradient(135deg, #ffd3b6, #ffaaa5); display: flex; align-items: center; justify-content: center; flex-direction: column;">
+                            <i class="fas fa-utensils" style="font-size: 3rem; color: #fff; opacity: 0.8; margin-bottom: 0.5rem;"></i>
+                            <p style="color: #fff; font-size: 0.9rem;">减脂期怎么吃外卖</p>
+                        </div>
+                        <div class="news-category">营养科普</div>
+                    </div>
+                    <div class="news-content">
+                        <h3 class="news-title">减脂期怎么吃外卖？记住这4个技巧</h3>
+                        <p class="news-excerpt">减脂期难免需要吃外卖，掌握这几个小技巧，让你在外卖中选择更健康的搭配。</p>
+                        <div class="news-meta">
+                            <span><i class="far fa-calendar"></i> 2026-06-01</span>
+                            <span><i class="far fa-eye"></i> 960</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="news-card reveal" onclick="location.href='health-detail.html'">
+                    <div class="news-image">
+                        <div style="width: 100%; height: 100%; background: linear-gradient(135deg, #c3bef7, #a29bfe); display: flex; align-items: center; justify-content: center; flex-direction: column;">
+                            <i class="fas fa-heartbeat" style="font-size: 3rem; color: #fff; opacity: 0.8; margin-bottom: 0.5rem;"></i>
+                            <p style="color: #fff; font-size: 0.9rem;">女性健康日常养护</p>
+                        </div>
+                        <div class="news-category">私密健康</div>
+                    </div>
+                    <div class="news-content">
+                        <h3 class="news-title">女性健康日常养护，从这5件小事开始</h3>
+                        <p class="news-excerpt">女性健康需要日常用心养护，这5件小事，帮你建立长期健康的基石。</p>
+                        <div class="news-meta">
+                            <span><i class="far fa-calendar"></i> 2026-05-28</span>
+                            <span><i class="far fa-eye"></i> 1,520</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center reveal" style="margin-top: var(--spacing-xl);">
+                <a href="health.html" class="btn btn-primary">查看更多文章</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer - 5列布局：品牌 + 快速导航 + 服务支持 + 联系我们 + 二维码 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- 第1列：品牌 -->
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <div style="width: 50px; height: 50px; background: var(--primary); border-radius: 12px; display: flex; align-items: center; justify-content: center; color: #fff; font-weight: 800; font-size: 1.5rem;">艾</div>
+                        <span style="font-size: 1.3rem; font-weight: 700; color: #fff;">艾丽<span style="color: var(--primary-light);">Aili</span></span>
+                    </div>
+                    <p class="footer-brand-text">植恩生物旗下女性健康管理品牌，专注女性全生命周期健康，以医药级品质守护每一位女性。</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link"><i class="fab fa-weixin"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-weibo"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-douyin"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-xiaohongshu"></i></a>
+                    </div>
+                </div>
+
+                <!-- 第2列：快速导航 -->
+                <div class="footer-links-section">
+                    <h4 class="footer-title">快速导航</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">首页</a></li>
+                        <li><a href="about.html">关于艾丽</a></li>
+                        <li><a href="strength.html">产研实力</a></li>
+                        <li><a href="products.html">产品中心</a></li>
+                    </ul>
+                </div>
+
+                <!-- 第3列：服务支持 -->
+                <div class="footer-links-section">
+                    <h4 class="footer-title">服务支持</h4>
+                    <ul class="footer-links">
+                        <li><a href="health.html">健康科普</a></li>
+                        <li><a href="news.html">公司动态</a></li>
+                        <li><a href="contact.html">购买咨询</a></li>
+                        <li><a href="digital.html">数字疗法</a></li>
+                    </ul>
+                </div>
+
+                <!-- 第4列：联系我们 -->
+                <div class="footer-contact-section">
+                    <h4 class="footer-title">联系我们</h4>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-phone footer-contact-icon"></i>
+                        <span>023-XXXXXXX</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-envelope footer-contact-icon"></i>
+                        <span>zhienshengwu@zein-bio.com</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-map-marker-alt footer-contact-icon"></i>
+                        <span>重庆市高新区金凤镇新州大道XX号</span>
+                    </div>
+                </div>
+
+                <!-- 第5列：二维码 -->
+                <div class="footer-qrcode-section">
+                    <h4 class="footer-title">关注我们</h4>
+                    <div class="footer-qrcodes">
+                        <div class="footer-qrcode-item">
+                            <div style="width: 100px; height: 100px; background: #fff; border-radius: var(--radius-md); padding: 5px; margin-bottom: 0.5rem; display: flex; align-items: center; justify-content: center;">
+                                <p style="font-size:0.75rem; color: var(--gray-500); text-align: center;">微信公众号<br>二维码</p>
+                            </div>
+                            <span class="footer-qrcode-label">微信公众号</span>
+                        </div>
+                        <div class="footer-qrcode-item">
+                            <div style="width: 100px; height: 100px; background: #fff; border-radius: var(--radius-md); padding: 5px; margin-bottom: 0.5rem; display: flex; align-items: center; justify-content: center;">
+                                <p style="font-size:0.75rem; color: var(--gray-500); text-align: center;">微信视频号<br>二维码</p>
+                            </div>
+                            <span class="footer-qrcode-label">微信视频号</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 艾丽 版权所有 | 渝ICP备2020011173号 | 渝公网安备50010702500608号 | 互联网药品信息服务资格证书：渝网药信备字[2025]00122号</p>
+                <p style="margin-top: 0.5rem; font-size: 0.8rem;">请仔细阅读产品说明书或者在医务人员的指导下购买和使用 | 免责声明：本站内容仅供参考，不作为诊断及医疗依据</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
